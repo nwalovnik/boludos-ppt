@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29",
+ "generated_at": "2026-12-30",
  "eventos": [
   {
    "fecha": "2026-01-06",
@@ -2286,7 +2286,7 @@
   {
    "fecha": "2026-09-30",
    "fuente": "INDEC",
-   "label": "Dosier estadístico de personas mayores 2026 Actualizado al 1/10/2026 CALENDARIO DE DIFUSIÓN. Segundo semestre de 2026",
+   "label": "Dosier estadístico de personas mayores 2026 Actualizado al 28/12/2026 CALENDARIO DE DIFUSIÓN. Segundo semestre de 2026",
    "periodo": "",
    "serie_key": null
   },
@@ -3019,20 +3019,6 @@
    "serie_key": null
   },
   {
-   "fecha": "2026-12-22",
-   "fuente": "INDEC",
-   "label": "Encuesta de tendencia de negocios. Industria manufacturera. Expectativas diciembre 2026",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-22",
-   "fuente": "INDEC",
-   "label": "-febrero 2027",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
    "fecha": "2026-12-23",
    "fuente": "INDEC",
    "label": "Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026",
@@ -3070,7 +3056,7 @@
   {
    "fecha": "2026-12-29",
    "fuente": "INDEC",
-   "label": "Estadísticas de productos industriales (EPI)",
+   "label": "Estadísticas de productos industriales (EPI) Estadísticas de bolsillo. I Sector agropecuario",
    "periodo": "",
    "serie_key": null
   },
@@ -3079,6 +3065,13 @@
    "fuente": "INDEC",
    "label": "Dotación de personal de la administración pública nacional, empresas y sociedades. Noviembre de 2026",
    "periodo": "2026-11",
+   "serie_key": null
+  },
+  {
+   "fecha": "2026-12-30",
+   "fuente": "INDEC",
+   "label": "INDEC Informa Encuesta de ocupación hotelera (EOH). Septiembre de 2026",
+   "periodo": "2026-09",
    "serie_key": null
   },
   {
@@ -3101,6 +3094,13 @@
    "label": "Recaudación tributaria nacional",
    "periodo": "2026-12",
    "serie_key": "rec"
+  },
+  {
+   "fecha": "2027-01-05",
+   "fuente": "INDEC",
+   "label": "Balance of Payments, International Investment Position, and External Debt. Preliminary data for the third quarter of 2026",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-01-06",
@@ -3287,8 +3287,8 @@
   {
    "fecha": "2027-01-28",
    "fuente": "INDEC",
-   "label": "INDEC Informa",
-   "periodo": "",
+   "label": "INDEC Informa Encuesta de ocupación hotelera (EOH). Octubre y noviembre de 2026",
+   "periodo": "2026-11",
    "serie_key": null
   },
   {
@@ -3495,6 +3495,13 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-02-26",
+   "fuente": "INDEC",
+   "label": "INDEC Informa Encuesta de ocupación hotelera (EOH). Diciembre de 2026",
+   "periodo": "2026-12",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-03-01",
    "fuente": "ARCA",
    "label": "Recaudación tributaria nacional",
@@ -3698,6 +3705,13 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-03-30",
+   "fuente": "INDEC",
+   "label": "INDEC Informa Encuesta de ocupación hotelera (EOH). Enero de 2027",
+   "periodo": "2027-01",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-03-31",
    "fuente": "INDEC",
    "label": "Incidencia de la pobreza y la indigencia en 31 aglomerados urbanos. Segundo semestre de 2026",
@@ -3724,6 +3738,13 @@
    "label": "Recaudación tributaria nacional",
    "periodo": "2027-03",
    "serie_key": "rec"
+  },
+  {
+   "fecha": "2027-04-06",
+   "fuente": "INDEC",
+   "label": "Balance of Payments, International Investment Position, and External Debt. Preliminary data for the fourth quarter of 2026",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-04-07",
@@ -3896,8 +3917,8 @@
   {
    "fecha": "2027-04-28",
    "fuente": "INDEC",
-   "label": "INDEC Informa",
-   "periodo": "",
+   "label": "INDEC Informa Encuesta de ocupación hotelera (EOH). Febrero de 2027",
+   "periodo": "2027-02",
    "serie_key": null
   },
   {
@@ -4067,6 +4088,13 @@
    "label": "Estadísticas de turismo internacional. Abril de 2027",
    "periodo": "2027-04",
    "serie_key": "turismo"
+  },
+  {
+   "fecha": "2027-05-28",
+   "fuente": "INDEC",
+   "label": "Encuesta de ocupación hotelera (EOH). Marzo de 2027",
+   "periodo": "2027-03",
+   "serie_key": null
   },
   {
    "fecha": "2027-05-31",
@@ -4295,7 +4323,14 @@
   {
    "fecha": "2027-06-30",
    "fuente": "INDEC",
-   "label": "Actualizado al 6/11/2026 CALENDARIO DE DIFUSIÓN. Primer semestre de 2027",
+   "label": "Encuesta de ocupación hotelera (EOH). Abril de 2027",
+   "periodo": "2027-04",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-06-30",
+   "fuente": "INDEC",
+   "label": "Actualizado al 28/12/2026 CALENDARIO DE DIFUSIÓN. Primer semestre de 2027",
    "periodo": "",
    "serie_key": null
   }
