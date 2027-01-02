@@ -1,678 +1,6 @@
 {
- "generated_at": "2027-01-01",
+ "generated_at": "2027-01-02",
  "eventos": [
-  {
-   "fecha": "2026-01-07",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-08",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-09",
-   "fuente": "BCRA",
-   "label": "Informe de Estabilidad Financiera (IEF)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-22",
-   "fuente": "BCRA",
-   "label": "Encuesta de Condiciones Crediticias (ECC)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-23",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-01-29",
-   "fuente": "BCRA",
-   "label": "Informe sobre Deuda Externa Privada",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-30",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-01-30",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-05",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-05",
-   "fuente": "BCRA",
-   "label": "Informe de Inversión Extranjera Directa",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-06",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-13",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-20",
-   "fuente": "BCRA",
-   "label": "Informe Sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-02-27",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-02-27",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-03-05",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-03-06",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-03-13",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-03-20",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-03-27",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-03-27",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-08",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-09",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-23",
-   "fuente": "BCRA",
-   "label": "Encuesta de Condiciones Crediticias (ECC)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-24",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-24",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-04-30",
-   "fuente": "BCRA",
-   "label": "Informe sobre Deuda Externa Privada",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-30",
-   "fuente": "BCRA",
-   "label": "Informe de Inclusión Financiera",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-04-30",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-07",
-   "fuente": "BCRA",
-   "label": "Informe sobre Inversión Extranjera Directa",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-07",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-08",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-13",
-   "fuente": "BCRA",
-   "label": "Informe de Política Monetaria (IPOM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-14",
-   "fuente": "BCRA",
-   "label": "Estados Contables",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-15",
-   "fuente": "BCRA",
-   "label": "Informe sobre Protección a las Personas Usuarias de Servicios Financieros",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-22",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-05-29",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-05-29",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-04",
-   "fuente": "BCRA",
-   "label": "Informe de Proveedores No Financieros de Crédito",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-04",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-05",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-12",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-19",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-06-26",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-26",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-06-29",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas anual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-06",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-07",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-08",
-   "fuente": "BCRA",
-   "label": "Informe de Estabilidad Financiera (IEF)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-23",
-   "fuente": "BCRA",
-   "label": "Encuesta de Condiciones Crediticias (ECC)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-24",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-07-30",
-   "fuente": "BCRA",
-   "label": "Informe sobre Deuda Externa Privada",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-31",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-07-31",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-06",
-   "fuente": "BCRA",
-   "label": "Informe sobre Inversión Extranjera Directa",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-06",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-06",
-   "fuente": "BCRA",
-   "label": "Informe de Política Monetaria",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-07",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-21",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-08-28",
-   "fuente": "BCRA",
-   "label": "Informe de la Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-08-28",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-09-04",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-09-07",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-09-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-09-18",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-09-25",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-09-25",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-06",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-07",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-16",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-10-22",
-   "fuente": "BCRA",
-   "label": "Encuesta de Condiciones Crediticias (ECC)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-29",
-   "fuente": "BCRA",
-   "label": "Informe sobre Deuda Externa Privada",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-29",
-   "fuente": "BCRA",
-   "label": "Informe de Política Monetaria",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-30",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-30",
-   "fuente": "BCRA",
-   "label": "Informe de Inclusión Financiera",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-10-30",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-05",
-   "fuente": "BCRA",
-   "label": "Informe sobre Inversión Extranjera Directa",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-05",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-11",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-13",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-20",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-11-26",
-   "fuente": "BCRA",
-   "label": "Informe sobre Proveedores No Financieros de Crédito",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-27",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-11-27",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-04",
-   "fuente": "BCRA",
-   "label": "Relevamiento de Expectativas de Mercado (REM)",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-09",
-   "fuente": "BCRA",
-   "label": "Informe Monetario Mensual",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-14",
-   "fuente": "BCRA",
-   "label": "Boletín Estadístico",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-18",
-   "fuente": "BCRA",
-   "label": "Informe sobre Bancos",
-   "periodo": "",
-   "serie_key": "mora"
-  },
-  {
-   "fecha": "2026-12-30",
-   "fuente": "BCRA",
-   "label": "Informe de Evolución del Mercado de Cambios y Balance Cambiario",
-   "periodo": "",
-   "serie_key": null
-  },
-  {
-   "fecha": "2026-12-30",
-   "fuente": "BCRA",
-   "label": "Informe de Pagos Minoristas",
-   "periodo": "",
-   "serie_key": null
-  },
   {
    "fecha": "2027-01-05",
    "fuente": "INDEC",
@@ -702,6 +30,13 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-01-07",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-01-08",
    "fuente": "INDEC",
    "label": "Índice de producción industrial manufacturero (IPI manufacturero). Noviembre de 2026",
@@ -714,6 +49,13 @@
    "label": "Indicadores de coyuntura de la actividad de la construcción. Noviembre de 2026",
    "periodo": "2026-11",
    "serie_key": "isac"
+  },
+  {
+   "fecha": "2027-01-08",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-01-11",
@@ -884,6 +226,20 @@
    "serie_key": "eph"
   },
   {
+   "fecha": "2027-02-04",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-02-04",
+   "fuente": "BCRA",
+   "label": "Informe sobre Inversión Extranjera Directa",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-02-05",
    "fuente": "INDEC",
    "label": "Índice de producción industrial manufacturero (IPI manufacturero). Diciembre de 2026",
@@ -896,6 +252,13 @@
    "label": "Indicadores de coyuntura de la actividad de la construcción. Diciembre de 2026",
    "periodo": "2026-12",
    "serie_key": "isac"
+  },
+  {
+   "fecha": "2027-02-05",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-02-10",
@@ -1094,10 +457,31 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-03-04",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-03-05",
    "fuente": "INDEC",
    "label": "Índice de producción industrial minero (IPI minero). Enero de 2027",
    "periodo": "2027-01",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-03-05",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-03-05",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
    "serie_key": null
   },
   {
@@ -1318,6 +702,13 @@
    "serie_key": "rec"
   },
   {
+   "fecha": "2027-04-05",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-04-06",
    "fuente": "INDEC",
    "label": "Balance of Payments, International Investment Position, and External Debt. Preliminary data for the fourth quarter of 2026",
@@ -1339,11 +730,25 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-04-07",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-04-08",
    "fuente": "INDEC",
    "label": "Evolución de la distribución del ingreso (EPH). Cuarto trimestre de 2026",
    "periodo": "4°T 2026",
    "serie_key": "eph"
+  },
+  {
+   "fecha": "2027-04-08",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-04-09",
@@ -1514,6 +919,13 @@
    "serie_key": "eph"
   },
   {
+   "fecha": "2027-04-29",
+   "fuente": "BCRA",
+   "label": "Informe sobre Deuda Externa Privada",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-04-30",
    "fuente": "INDEC",
    "label": "Dotación de personal de la administración pública nacional, empresas y sociedades. Marzo de 2027",
@@ -1526,6 +938,13 @@
    "label": "Bases de microdatos de la Encuesta Permanente de Hogares (EPH). Cuarto trimestre de 2026",
    "periodo": "4°T 2026",
    "serie_key": "eph"
+  },
+  {
+   "fecha": "2027-04-30",
+   "fuente": "BCRA",
+   "label": "Informe de Inclusión Financiera",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-05-03",
@@ -1549,6 +968,20 @@
    "serie_key": null
   },
   {
+   "fecha": "2027-05-06",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-05-06",
+   "fuente": "BCRA",
+   "label": "Informe sobre Inversión Extranjera Directa",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
    "fecha": "2027-05-07",
    "fuente": "INDEC",
    "label": "Índice de producción industrial manufacturero (IPI manufacturero). Marzo de 2027",
@@ -1561,6 +994,20 @@
    "label": "Indicadores de coyuntura de la actividad de la construcción. Marzo de 2027",
    "periodo": "2027-03",
    "serie_key": "isac"
+  },
+  {
+   "fecha": "2027-05-07",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-05-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
   },
   {
    "fecha": "2027-05-11",
@@ -1714,6 +1161,34 @@
    "fuente": "INDEC",
    "label": "Accesos a internet. Primer trimestre de 2027",
    "periodo": "1°T 2027",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-06-04",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-06-04",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-06-04",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-06-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
    "serie_key": null
   },
   {
@@ -1923,6 +1398,160 @@
    "fecha": "2027-06-30",
    "fuente": "INDEC",
    "label": "Actualizado al 28/12/2026 CALENDARIO DE DIFUSIÓN. Primer semestre de 2027",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-07-02",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-07-06",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-07-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-07-29",
+   "fuente": "BCRA",
+   "label": "Informe sobre Deuda Externa Privada",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-08-05",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-08-05",
+   "fuente": "BCRA",
+   "label": "Informe sobre Inversión Extranjera Directa",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-08-06",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-08-06",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-09-03",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-09-06",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-09-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-10-01",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-10-06",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-10-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-10-28",
+   "fuente": "BCRA",
+   "label": "Informe sobre Deuda Externa Privada",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-10-29",
+   "fuente": "BCRA",
+   "label": "Informe de Inclusión Financiera",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-11-04",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-11-05",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-11-05",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-12-03",
+   "fuente": "BCRA",
+   "label": "Informe de Pagos Minoristas",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-12-06",
+   "fuente": "BCRA",
+   "label": "Relevamiento de Expectativas de Mercado (REM)",
+   "periodo": "",
+   "serie_key": null
+  },
+  {
+   "fecha": "2027-12-07",
+   "fuente": "BCRA",
+   "label": "Informe Monetario Mensual",
    "periodo": "",
    "serie_key": null
   }
